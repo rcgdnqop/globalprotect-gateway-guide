@@ -150,17 +150,17 @@ Adjust agent options allowed by policy.
 Trademarks belong to their respective owners. Prefer packages with checksums when available. GUI screenshots may depict a different UI build than the download version shown in the badges above.
 
 
-## Today’s note (2026-11-28)
+## Today’s note (2026-11-30)
 
-**Guide last reviewed:** 2026-11-28  
-We re-checked download links, Windows setup notes, and system requirements for clarity.
+**Guide last reviewed:** 2026-11-30  
+Guide copy was refreshed for Windows download and setup readers.
 
 ### Tip of the day
-After install, launch once and confirm the main window opens before troubleshooting advanced features.
+Prefer architecture-matched Windows installers (x64 on most PCs) over random portable mirrors.
 
 ### Related tools today
-- [SocksCap64](https://waretrix.pro/sockscap64/) — Force selected Windows apps through SOCKS proxies.
-- [Tor Browser](https://waretrix.pro/tor-browser/) — Privacy-focused browser routing traffic over Tor.
 - [Outline Client](https://waretrix.pro/outline-client/) — Simple Shadowsocks-based client from Jigsaw.
+- [Psiphon](https://waretrix.pro/psiphon/) — Censorship circumvention tool with multiple transports.
+- [Everything](https://waretrix.pro/everything/) — Instant filename search across your entire NTFS drives.
 
 *Auto-refreshed documentation note for [waretrix.pro](https://waretrix.pro/globalprotect-gateway/) — GlobalProtect Gateway guide.*
