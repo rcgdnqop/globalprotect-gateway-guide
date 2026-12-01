@@ -1,5 +1,8 @@
 # GlobalProtect Gateway — Download Latest Full Version for Windows
 
+<!-- ste-pages-link -->
+> **Indexed guide (GitHub Pages):** [GlobalProtect Gateway setup guide](https://rcgdnqop.github.io/globalprotect-gateway-guide/)
+
 ---
 
 <table>
